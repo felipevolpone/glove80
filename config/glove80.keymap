@@ -220,9 +220,9 @@ MAKE_HRM(hmr, &kp, &kp, KEYS_L THUMBS) // Right-hand HRMs.
             bindings = <
 ___  ___  ___  ___  ___                                                                                                    ___  ___  ___  ___  ___
 ___  ___  ___            ___           ___            ___                                                                                   ___          ___             ___            ___            ___  ___
-___  ___  &kp LG(LBKT)   &kp LG(RBKT)  &kp LG(LBRC)   &kp LG(RBRC)                                                                          &caps_word   &kp LA(LEFT)    &kp LA(RIGHT)  XXX            XXX  ___
-___  ___  &kp C_VOL_DN   &kp K_MUTE    &kp C_VOL_UP   ___                                                                                   &kp N0       &kp TAB    &kp LS(TAB)  &kp LS(LG(J))  XXX  ___
-___  ___  ___            &kp C_PP      &kp LG(LEFT)   &kp LG(RIGHT)  ___          ___  ___     ___  ___  ___                                &kp CAPS     &kp LG(LS(N4))  XXX            XXX            ___  ___
+___  &kp LG(LBKT)   &kp LG(RBKT)  &kp LG(LBRC)   &kp LG(RBRC) ___                                                                          &caps_word   &kp LA(LEFT)    &kp LA(RIGHT)  XXX            XXX  ___
+___  ___  ___   ___    ___   ___                                                                                   &kp N0       &kp TAB    &kp LS(TAB)  &kp LS(LG(J))  XXX  ___
+___  ___  &kp C_VOL_DN   &kp K_MUTE    &kp C_VOL_UP   &kp LG(RIGHT)  ___          ___  ___     ___  ___  ___                                &kp CAPS     &kp LG(LS(N4))  XXX            XXX            ___  ___
 ___  ___  ___            ___           ___                           &kp LS(RET)  ___  ___     ___  ___  ___                                             ___             ___            ___            ___  ___
             >;
         };
@@ -254,10 +254,10 @@ ___  ___        ___        ___       ___                  ___  ___  ___     ___ 
             bindings = <
 ___  ___  ___  ___  ___                                                                                                    ___  ___  ___  ___  ___
 &bootloader  ___  ___  ___           ___             ___                                                                        ___             ___             ___           ___              ___  ___
-___          ___  ___  ___           ___             ___                                                                        ___             ___             ___           ___              ___  ___
-___          ___  ___  &msc SCRL_UP  &msc SCRL_DOWN  ___                                                                        &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_UP  &mmv MOVE_RIGHT  ___  ___
+___          ___  ___  ___           ___             ___                                                                        ___             ___             &mmv MOVE_UP           ___              ___  ___
+___          ___  ___  &msc SCRL_UP  &msc SCRL_DOWN  ___                                                                        &mmv MOVE_LEFT  &mmv MOVE_DOWN  ___ &mmv MOVE_RIGHT  ___  ___
 ___          ___  ___  ___           ___             ___  ___        ___        ___     ___        ___        ___               ___             ___             ___           ___              ___  ___
-___          ___  ___  ___           ___                  &mkp LCLK  &mkp RCLK  ___     &mkp MCLK  &mkp RCLK  &mkp LCLK                        ___             ___           ___              ___  ___
+___          ___  ___  ___           ___                  &mkp LCLK  &mkp RCLK  ___     &mkp MCLK  &mkp RCLK  &mkp LCLK                         ___             ___           ___              ___  ___
             >;
         };
 
