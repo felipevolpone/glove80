@@ -164,6 +164,23 @@ MAKE_HRM(hmr, &kp, &kp, KEYS_L THUMBS) // Right-hand HRMs.
             #binding-cells = <0>;
             bindings = <&kp LC(A) &kp N>;
         };
+
+        /* Right Cmd + key for the rcmd app switcher, e.g. &rcmd A (same as
+         * ~/p/Adv360-Pro-ZMK). A plain &kp RG(A) sends Right Cmd and the key
+         * at once and rcmd ignores it, so press Right Cmd first, tap the key
+         * and release Right Cmd last, with a short pause between each step. */
+        rcmd: rcmd_app_switch {
+            compatible = "zmk,behavior-macro-one-param";
+            #binding-cells = <1>;
+            wait-ms = <40>;
+            tap-ms = <40>;
+            bindings
+                = <&macro_press &kp RGUI>
+                , <&macro_param_1to1>
+                , <&macro_tap &kp MACRO_PLACEHOLDER>
+                , <&macro_release &kp RGUI>
+                ;
+        };
     };
 
     /* Combos on the right home row: H=40 J=41 K=42 L=43 */
@@ -220,8 +237,8 @@ MAKE_HRM(hmr, &kp, &kp, KEYS_L THUMBS) // Right-hand HRMs.
             bindings = <
 ___  ___  ___  ___  ___                                                                                                                    ___  ___  ___  ___  ___
 ___  ___  ___            ___           ___            ___                                                                                  ___          ___             ___            ___           ___  ___
-___  &kp LG(LBKT)   &kp LG(RBKT)  &kp LG(LBRC)   &kp LG(RBRC) ___                                                                          &caps_word   &kp LA(LEFT)    &kp LA(RIGHT)  XXX            XXX  ___
-___  ___  ___   ___    ___   ___                                                                                                           &kp N0       &kp TAB         &kp LS(TAB)    &kp LS(LG(J))  XXX  ___
+___  &kp LG(LBKT)   &kp LG(RBKT)  &kp LG(LBRC)   &kp LG(RBRC)  ___                                                                          &caps_word   &kp LA(LEFT)    &kp LA(RIGHT)  XXX            XXX  ___
+___  &rcmd A        ___           &rcmd D        &kp LG(GRAVE) ___                                                                          &kp N0       &kp TAB         &kp LS(TAB)    &kp LS(LG(J))  XXX  ___
 ___  ___  ___   ___    ___   ___                                     ___  ___  ___             ___  ___  ___                               &kp CAPS     &kp LG(LS(N4))  XXX            XXX            ___  ___
 ___  ___  ___   ___    ___                                   &kp LS(RET)  ___  ___     ___  ___  ___                                            ___             ___            ___            ___  ___
             >;
