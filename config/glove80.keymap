@@ -207,7 +207,7 @@ MAKE_HRM(hmr, &kp, &kp, KEYS_L THUMBS) // Right-hand HRMs.
 
         base_layer {
             bindings = <
-&kp LG(SPACE)  &kp LG(GRAVE)&kp F3     &kp F4     &kp F5                                                                                             &kp F6  &kp F7       &kp F8        &kp F9        &kp F10
+&kp LG(SPACE)  &kp LG(GRAVE)&kp F3     &kp F4     &kp F5                                                                                       &kp C_VOL_DN  &kp C_PP     &kp C_VOL_UP  &kp F9        &kp F10
 &kp GRAVE      &kp N1       &kp N2       &kp N3        &kp N4        &kp N5                                                                          &kp N6  &kp N7       &kp N8        &kp N9        &kp N0    &kp MINUS
 &kp TAB        &kp Q        &kp W        &kp E         &kp R         &kp T                                                                           &kp Y   &kp U        &kp I         &kp O         &kp P     &kp BSLH
 &kp ESC        &hml LGUI A  &hml LALT S  &hml LSHFT D  &hml LCTRL F  &kp G                                                                           &kp H   &hmr LCTRL J &hmr LSHFT K  &hmr LALT L   &hmr LGUI SEMI  &kp SQT
@@ -218,13 +218,13 @@ MAKE_HRM(hmr, &kp, &kp, KEYS_L THUMBS) // Right-hand HRMs.
 
         nav_layer {
             bindings = <
-___  ___  ___  ___  ___                                                                                                    &kp C_VOL_DN   &kp K_MUTE    &kp C_VOL_UP   ___  ___
-___  ___  ___            ___           ___            ___                                                                                   ___          ___             ___            ___           ___  ___
+___  ___  ___  ___  ___                                                                                                                    ___  ___  ___  ___  ___
+___  ___  ___            ___           ___            ___                                                                                  ___          ___             ___            ___           ___  ___
 ___  &kp LG(LBKT)   &kp LG(RBKT)  &kp LG(LBRC)   &kp LG(RBRC) ___                                                                          &caps_word   &kp LA(LEFT)    &kp LA(RIGHT)  XXX            XXX  ___
 ___  ___  ___   ___    ___   ___                                                                                                           &kp N0       &kp TAB         &kp LS(TAB)    &kp LS(LG(J))  XXX  ___
 ___  ___  ___   ___    ___   ___                                     ___  ___  ___             ___  ___  ___                               &kp CAPS     &kp LG(LS(N4))  XXX            XXX            ___  ___
 ___  ___  ___   ___    ___                                   &kp LS(RET)  ___  ___     ___  ___  ___                                            ___             ___            ___            ___  ___
-            
+            >;
         };
 
         sym_layer {
