@@ -70,7 +70,7 @@
                 HOLD_TAP_CORE;                                                 \
                 bindings = <HOLD>, <TAP>;                                      \
                 flavor = "balanced";                                           \
-                tapping-term-ms = <240>;                                       \
+                tapping-term-ms = <180>;                                       \
                 quick-tap-ms = <QUICK_TAP_MS>;                                 \
                 require-prior-idle-ms = <150>;                                 \
                 hold-trigger-on-release;                                       \
